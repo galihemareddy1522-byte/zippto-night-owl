@@ -1,0 +1,10 @@
+Issue,Rows affected,Cleaning method,Rows remaining
+Raw orders.csv,340249,Loaded as delivered,340249
+UTC timestamps (legacy_pos),102224,Added 5h30m to convert to IST,340249
+Inconsistent city spellings,102359,"Trimmed, lower-cased, mapped to 4 cities",340249
+Duplicate rows (app + legacy_pos copies),3702,Kept one row per order_id (123 of these are repeated refund rows),336547
+"Test orders (is_test, customer C_TEST_QA, GMV Rs 1)",900,Removed: not real demand,335647
+Refunds stored as negative rows,10005,Moved to refunds table and summed onto the original order,325642
+Cancelled orders (no delivery time),8661,Excluded from delivered-order analysis,316981
+Invalid records among delivered orders,0,"Checked GMV, discount, delivery time: none found",316981
+Missing promo_code (delivered),259991,Kept: blank means no promo used,316981

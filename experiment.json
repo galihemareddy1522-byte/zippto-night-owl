@@ -1,0 +1,77 @@
+{
+ "srm_p": 0.33887923920748797,
+ "city_p": 0.4924894781041237,
+ "novelty": {
+  "early_lift_pct": 31.895009905407175,
+  "late_lift_pct": 3.6650202281824664,
+  "late_diff": 0.003043955179468358,
+  "late_p": 0.22870265352732688,
+  "change_in_diff": -0.02219494367401144,
+  "change_ci": [
+   -0.027894445871286404,
+   -0.016495441476736473
+  ],
+  "change_p": 2.347921843834108e-14,
+  "lift_slope_per_week": -4.25794797681422,
+  "slope_p": 0.0021533145059901885
+ },
+ "night_day": {
+  "adopters_pre": 0.4317434210526316,
+  "adopters_post_day": 0.42988960749330957,
+  "others_pre": 0.4248910147735529,
+  "others_post_day": 0.4296629026398644,
+  "did": -0.00662570142563349,
+  "ci": [
+   -0.014259161255577578,
+   0.0010077584043105981
+  ],
+  "p": 0.08889780166648434
+ },
+ "forecast": {
+  "method": "Mean of last 4 weeks (flat)",
+  "weekly": [
+   {
+    "week": 17,
+    "orders": 3570.0,
+    "low": 3476.5762342869866,
+    "high": 3663.4237657130134
+   },
+   {
+    "week": 18,
+    "orders": 3570.0,
+    "low": 3476.5762342869866,
+    "high": 3663.4237657130134
+   },
+   {
+    "week": 19,
+    "orders": 3570.0,
+    "low": 3476.5762342869866,
+    "high": 3663.4237657130134
+   },
+   {
+    "week": 20,
+    "orders": 3570.0,
+    "low": 3476.5762342869866,
+    "high": 3663.4237657130134
+   }
+  ],
+  "holdout_mape_flat4": 2.225489114698942,
+  "holdout_mape_loglinear": 3.2962373640606444,
+  "holdout_mape_last2": 0.9869040889391445
+ },
+ "economics": {
+  "var_cm_per_night_order": 48.70962650035784,
+  "var_cm_by_group": {
+   "control": 61.98528149238354,
+   "free_delivery": 37.25838391519614
+  },
+  "breakeven_orders_per_store_night": 47.21859240663862,
+  "actual_orders_per_store_night": 32.74888392857143,
+  "total_night_cm": -631513.4296,
+  "total_night_cm_after_refunds": -1010511.7096000001,
+  "scenario_all_users_8w": {
+   "control": 13556297.529671801,
+   "free_delivery": 13242766.275381554
+  }
+ }
+}
