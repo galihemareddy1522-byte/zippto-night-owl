@@ -15,7 +15,7 @@ def load():
     o = pd.read_parquet(ROOT / "orders_clean.parquet")
     o["period"] = o.night.map({True: "Night", False: "Day"})
     o["hour_band"] = pd.cut(o.hour, [-1, 3, 11, 16, 21, 23], labels=BANDS).astype(str)
-    sn = pd.read_csv(ROOT / "data/store_nights.csv")
+    sn = pd.read_csv(ROOT / "store_nights.csv")
     cust = pd.read_csv(ROOT / "data/customers_clean.csv")
     ans = json.loads((ROOT / "reports/answers.json").read_text())
     return o, sn, cust, ans
